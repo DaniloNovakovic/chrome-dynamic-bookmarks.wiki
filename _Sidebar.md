@@ -1,0 +1,6 @@
+- [[Home]]
+- [[FAQ]]
+- Using Extension
+  - Popup
+  - Manager
+  - Options
