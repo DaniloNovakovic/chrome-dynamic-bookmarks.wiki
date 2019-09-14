@@ -4,3 +4,7 @@
   - Popup
   - Manager
   - Options
+- Development
+  - Folder structure
+  - Webpack configuration
+  - Chrome storage
