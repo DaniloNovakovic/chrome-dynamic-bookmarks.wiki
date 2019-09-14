@@ -1,0 +1,1 @@
+While [README](https://github.com/DaniloNovakovic/chrome-dynamic-bookmarks/blob/master/README.md) served as a basic introductory guide aimed for new users, Wiki pages aim to provide more in-depth content for developers.
